@@ -1,7 +1,0 @@
-俐方體11號（Cubic 11）
-由 ACh-K 以 M+ BITMAP FONTS 的 M+ gothic 12r 為基礎修改擴充，
-採 SIL Open Font License 1.1 授權發布。
-授權全文：https://openfontlicense.org/open-font-license-official-text/
-
-本資料夾的網頁字型檔由 @chinese-fonts/cubic 3.0.0（cn-font-split 切分，MIT 授權，
-見 LICENSE-cn-font-split.txt）提供，未經修改。
